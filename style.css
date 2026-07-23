@@ -1,0 +1,442 @@
+/* ========================= */
+/* RESET */
+/* ========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    overflow-x:hidden;
+
+    background:#07111f;
+
+    font-family:'Cormorant Garamond', serif;
+
+    color:white;
+}
+
+
+/* ========================= */
+/* FUNDO */
+/* ========================= */
+
+.background{
+
+    position:fixed;
+
+    inset:0;
+
+    background:
+    radial-gradient(circle at top,#1d2f54 0%,#07111f 55%,#02060d 100%);
+
+    z-index:-3;
+}
+
+
+/* ========================= */
+/* ESTRELAS */
+/* ========================= */
+
+#stars{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:-2;
+
+    overflow:hidden;
+}
+
+
+/* ========================= */
+/* INTRO */
+/* ========================= */
+
+#intro{
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:25px;
+
+}
+
+.intro-box{
+
+    max-width:650px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(14px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:20px;
+
+    padding:60px 45px;
+
+    text-align:center;
+
+    box-shadow:
+    0 20px 60px rgba(0,0,0,.45);
+
+}
+
+.intro-box h1{
+
+    font-family:'Dancing Script', cursive;
+
+    font-size:4rem;
+
+    color:#ffe6b5;
+
+    margin-bottom:20px;
+
+}
+
+.intro-box p{
+
+    font-size:1.4rem;
+
+    line-height:1.8;
+
+    color:#ececec;
+
+    margin-bottom:40px;
+
+}
+
+
+/* ========================= */
+/* BOTÃO */
+/* ========================= */
+
+button{
+
+    cursor:pointer;
+
+    border:none;
+
+    border-radius:40px;
+
+    padding:18px 45px;
+
+    font-size:1.05rem;
+
+    font-weight:bold;
+
+    transition:.35s;
+
+    background:#d89b43;
+
+    color:white;
+
+    box-shadow:
+    0 10px 25px rgba(216,155,67,.35);
+
+}
+
+button:hover{
+
+    transform:translateY(-5px);
+
+    background:#f2b85e;
+
+    box-shadow:
+    0 15px 35px rgba(216,155,67,.5);
+
+}
+
+
+/* ========================= */
+/* CARTA */
+/* ========================= */
+
+#letterSection{
+
+    width:100%;
+
+    display:flex;
+    justify-content:center;
+
+    padding:80px 20px;
+
+}
+
+.letter{
+
+    width:min(900px,95%);
+
+    background:#f7ecd7;
+
+    color:#382916;
+
+    border-radius:12px;
+
+    padding:70px;
+
+    box-shadow:
+
+    0 25px 70px rgba(0,0,0,.45),
+
+    inset 0 0 50px rgba(0,0,0,.06);
+
+    position:relative;
+
+}
+
+
+/* sombra da folha */
+
+.letter::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:12px;
+
+    border:1px solid rgba(0,0,0,.08);
+
+    pointer-events:none;
+
+}
+
+
+/* ========================= */
+/* TITULOS */
+/* ========================= */
+
+.letter h1{
+
+    text-align:center;
+
+    font-size:3.5rem;
+
+    font-family:'Dancing Script', cursive;
+
+    margin-bottom:10px;
+
+    color:#8a5b1f;
+
+}
+
+.letter h2{
+
+    text-align:center;
+
+    font-weight:400;
+
+    margin-bottom:45px;
+
+    font-size:1.8rem;
+
+}
+
+
+/* ========================= */
+/* TEXTO */
+/* ========================= */
+
+#text{
+
+    font-size:1.55rem;
+
+    line-height:2.15;
+
+    white-space:pre-wrap;
+
+    text-align:justify;
+
+    min-height:350px;
+
+}
+
+
+/* ========================= */
+/* ASSINATURA */
+/* ========================= */
+
+.signature{
+
+    margin-top:70px;
+
+    text-align:right;
+
+    animation:fade 2s ease;
+
+}
+
+.signature p{
+
+    font-size:1.35rem;
+
+}
+
+.signature h3{
+
+    margin-top:10px;
+
+    font-family:'Dancing Script', cursive;
+
+    font-size:2.8rem;
+
+    color:#7b4517;
+
+}
+
+
+/* ========================= */
+/* FINAL */
+/* ========================= */
+
+#ending{
+
+    width:100%;
+
+    padding:80px 20px;
+
+    display:flex;
+    justify-content:center;
+
+}
+
+.ending-box{
+
+    max-width:650px;
+
+    text-align:center;
+
+    color:white;
+
+    animation:fade 2s ease;
+
+}
+
+.ending-box h2{
+
+    font-size:3rem;
+
+    margin-bottom:20px;
+
+}
+
+.ending-box p{
+
+    font-size:1.5rem;
+
+    line-height:2;
+
+}
+
+
+/* ========================= */
+/* UTILIDADES */
+/* ========================= */
+
+.hidden{
+
+    display:none;
+
+}
+
+
+/* ========================= */
+/* ANIMAÇÕES */
+/* ========================= */
+
+@keyframes fade{
+
+    from{
+
+        opacity:0;
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+
+/* ========================= */
+/* RESPONSIVO */
+/* ========================= */
+
+@media(max-width:768px){
+
+    .intro-box{
+
+        padding:40px 25px;
+
+    }
+
+    .intro-box h1{
+
+        font-size:3rem;
+
+    }
+
+    .intro-box p{
+
+        font-size:1.15rem;
+
+    }
+
+    .letter{
+
+        padding:35px;
+
+    }
+
+    .letter h1{
+
+        font-size:2.7rem;
+
+    }
+
+    .letter h2{
+
+        font-size:1.4rem;
+
+    }
+
+    #text{
+
+        font-size:1.25rem;
+
+        line-height:1.9;
+
+    }
+
+    .signature h3{
+
+        font-size:2.2rem;
+
+    }
+
+}

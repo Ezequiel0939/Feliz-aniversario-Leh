@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Aniversário ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Fonte -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Fundo -->
+    <div class="background"></div>
+
+    <!-- Estrelas -->
+    <div id="stars"></div>
+
+    <!-- Tela Inicial -->
+    <section id="intro">
+
+        <div class="intro-box">
+
+            <h1>Para você ❤️</h1>
+
+            <p>
+                Há algumas palavras que eu queria que você lesse...
+            </p>
+
+            <button id="openLetter">
+                Abrir Carta
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Carta -->
+    <main id="letterSection" class="hidden">
+
+        <div class="letter">
+
+            <h1>Feliz Aniversário</h1>
+
+            <h2>Meu amor...</h2>
+
+            <!-- Texto será escrito pelo JS -->
+            <div id="text"></div>
+
+            <div class="signature hidden">
+
+                <p>Com todo o meu amor,</p>
+
+                <h3>Ezequiel ❤️</h3>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Mensagem Final -->
+    <section id="ending" class="hidden">
+
+        <div class="ending-box">
+
+            <h2></h2>
+
+            <p>
+                Algumas cartas terminam com um ponto final.
+                <br><br>
+                A nossa termina querendo ter uma continuação.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Música -->
+    <audio id="music" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
